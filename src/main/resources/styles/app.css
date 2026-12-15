@@ -1,0 +1,84 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14pt;
+    -fx-background-color: #FFFFFF;
+}
+
+.header {
+    -fx-background-color: #2E7D6B;
+    -fx-alignment: center-left;
+    -fx-spacing: 12.0;
+    -fx-padding: 8.0 12.0 8.0 12.0;
+}
+
+.header .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+.titulo {
+    -fx-font-size: 22pt;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.subtitulo {
+    -fx-font-size: 16pt;
+    -fx-font-weight: bold;
+}
+
+.texto {
+    -fx-font-size: 14pt;
+}
+
+.button {
+    -fx-background-color: #2E7D6B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14pt;
+    -fx-background-radius: 6.0;
+    -fx-padding: 6.0 12.0 6.0 12.0;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #256457;
+}
+
+.boton-destacado {
+    -fx-background-color: #F28C28;
+}
+
+.boton-destacado:hover {
+    -fx-background-color: #D9791E;
+}
+
+.list-view .list-cell:selected,
+.table-view .table-row-cell:selected,
+.choice-box .list-cell:selected,
+.combo-box .list-cell:selected {
+    -fx-background-color: #F28C28;
+    -fx-text-fill: #FFFFFF;
+}
+
+.list-view .list-cell:selected .label,
+.table-view .table-row-cell:selected .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2E7D6B;
+}
+
+.table-view .column-header .label,
+.table-view .corner .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+.text-field,
+.choice-box {
+    -fx-font-size: 14pt;
+}
+
+.mensaje {
+    -fx-text-fill: #C62828;
+}
